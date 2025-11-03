@@ -1,0 +1,1971 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&display=swap');
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+:root {
+  ---colour1: rgb(51, 51, 51);
+  ---colour2: rgb(37, 37, 37);
+  ---colour3: white;
+  ---colour4: rgb(0, 0, 0);
+  ---colour5:rgb(240,112,90);
+  ---colour6:rgb(22,22,23);
+  ---colour7:rgb(130,131,134);
+  ---colour8:rgb(154,80,67);
+  ---colour9:transparent;
+}
+.body {
+  background-color: var(---colour2);
+}
+.navbar{
+    background-color: var(---colour4);
+    color: var(---colour3);
+    border:4px solid;
+    border-top-color: var(---colour4);
+    border-left-color: var(---colour4);
+    border-right-color: var(---colour4);
+    border-bottom-color: var(---colour5);
+}
+.navbardiv{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color: var(---colour3);
+    padding-left: 150px;
+}
+.navbardiv >span{
+    padding: 4px 12px;
+}
+#navmenu{
+    display: flex;
+    gap: 20px;
+    padding-top: 22px;
+    padding: auto;
+}
+.navchild1{
+    color: var(---colour3);
+    font-size: 16px;
+    font-family:"Clash Grotesk",sans-serif;
+}
+.profile{
+    font-size: 16px;
+    font-family:"Clash Grotesk",sans-serif;
+    padding-left: 250px;
+    padding-top: 22px ;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+.advert1{
+    background-color:var(---colour6);
+    color:var(---colour3);
+    text-align: center;
+    padding-top: 10px;
+    height: 310px
+}
+#advertimage1{
+    text-align: center;
+    margin-top: 10px;
+}
+.advert2{
+    color:var(---colour3);
+    text-align: center;
+    padding-top: 10px;
+    height: 310px
+}
+#advertimage2{
+  margin-top: 10px;
+  background-attachment: fixed;
+}
+#image1 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 648px;
+  height: 366px;
+  background-image: url(/static/image/ball1.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup1 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 648px;
+  height: 366px;
+  background-color: var(---colour1);
+  padding: 24px 25.3241px 32px;
+}
+#writeup1 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup1 > h3 {
+  color: var(---colour3);
+  font-size: 32px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+#writeup1 > p {
+  color: var(---colour3);
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 10px;
+}
+.icon1{
+    color: var(---colour3);
+    margin-top: 70px;
+    gap: 10px;
+}
+#image2 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball3.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup2 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  margin-bottom: 28px;
+  padding: 16px 15.9954px;
+}
+#writeup2 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup2 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon2{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+#image3 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball4.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup3 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+#writeup3 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup3 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon3{
+    color: var(---colour3);
+    margin-top: 40px;
+    gap: 10px;
+}
+.maindiv {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+#box1 {
+  height: 715px;
+  width: 330px;
+  background-color: var(---colour1);
+  margin-top: 30px;
+  border-radius: 4px;
+  padding: 16px 15.9954px;
+}
+#box1 > h2 {
+  font-size: 28px;
+  font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+  color: var(---colour3);
+  padding-bottom: 10px;
+}
+#box1 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#box1 > h3 {
+  font-size: 16px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+  padding-bottom: 10px;
+}
+#box1 > hr {
+  color: var(---colour1);
+}
+.parent3 {
+  margin-top: 30px;
+}
+#image4 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball5.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup4 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+  margin-bottom: 10px;
+}
+#writeup4 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup4 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon4{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+#image5 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball6.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup5 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+#writeup5 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup5 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon5{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+.parent4 {
+  margin-top: 30px;
+}
+#image6 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball7.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup6 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+  margin-bottom: 10px;
+}
+#writeup6 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup6 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon6{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+#image7 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball8.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup7 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+#writeup7 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup7 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon7{
+    color: var(---colour3);
+    margin-top: 40px;
+    gap: 10px;
+}
+.parent5 {
+  margin-top: 30px;
+}
+#image8 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball9.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup8 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+  margin-bottom: 10px;
+}
+#writeup8 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup8 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon8{
+    color: var(---colour3);
+    margin-top: 40px;
+    gap: 10px;
+}
+#image9 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-image: url(/static/image/ball10.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+#writeup9 {
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 176px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+#writeup9 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour3);
+}
+#writeup9 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon9{
+    color: var(---colour3);
+    margin-top: 40px;
+    gap: 10px;
+}
+.advert3{
+    border-radius: 7px;
+    background-color:var(---colour6);
+    color:var(---colour3);
+    text-align: center;
+    padding-top: 20px;
+    margin: auto;
+    margin-top: 90px;
+    width: 1320px;
+    height: 340px
+}
+.advert3 >span{
+    color: var(---colour7);
+   font-size: 20px;
+   font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  
+}
+#advertimage3{
+    text-align: center;
+    margin: 90px;
+}
+.head1{
+  color: var(---colour3);
+  font-size: 40px;
+  font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+  margin: 20px 0px 10px 280px;
+}
+.container2{
+  display: flex;
+  justify-content: center;
+}
+#videowriteup {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  width: 660px;
+  height: 371px;
+  background-color: var(---colour1);
+  padding: 28px 36px;
+}
+#videowriteup > span {
+  font-size: 15px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+#videowriteup > h3 {
+  color: var(---colour3);
+  font-size: 32px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin:20px 0px 30px 0px;
+}
+#videowriteup > p {
+  color: var(---colour3);
+  font-size: 20px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 10px;
+}
+.videoicon{
+  color: var(---colour3);
+  margin-top: 45px;
+  gap: 10px;
+}
+.videoicon > span{
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+}
+.container3{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+.image10{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/ball11.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup10{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup10 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup10 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon10{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+.image11{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/ball12.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup11{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width:312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup11 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup11 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon11{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+.image12{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width:312px;
+  height: 175px;
+  background-image: url(/static/image/ball13.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup12{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup12 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup12 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon12{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+.image13{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width:312px;
+  height: 175px;
+  background-image: url(/static/image/ball14.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup13{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width:312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup13 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup13 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon13{
+    color: var(---colour3);
+    margin-top: 20px;
+    gap: 10px;
+}
+#button1{
+  border: 2px solid var(---colour8);
+  display: block;
+  margin: auto;
+  background-color: var(---colour9);
+  color: var(---colour3);
+  padding: 6px 40px;
+  font-size: 16px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  border-radius: 20px;
+  &:hover{
+      background-color: var(---colour8);
+      color: var(---colour3);
+      cursor: pointer;
+  }
+}
+.advert4{
+  border-radius: 7px;
+  background-color:var(---colour6);
+  color:var(---colour3);
+  text-align: center;
+  padding-top: 20px;
+  margin: auto;
+  margin-top: 50px;
+  width: 1320px;
+  height: 300px
+}
+.advert4 >span{
+  color: var(---colour7);
+ font-size: 20px;
+ font-family: Satoshi, "Satoshi Fallback", sans-serif;
+
+}
+#advertimage4{
+  text-align: center;
+  margin: 90px;
+}
+
+.container4{
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+.image14{
+  border-bottom-left-radius: 4px;
+  border-top-left-radius: 4px;
+  width:660px;
+  height: 320px;
+  background-image: url(/static/image/imag1.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup14{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 660px;
+  height: 320px;
+  background-color: var(---colour4);
+  padding: 32px;
+}
+.writeup14 > img{
+  padding-left: 250px;
+}
+.writeup14 > p{
+  margin-bottom: 40px;
+  color: var(---colour3);
+  font-size: 32px;
+  padding-left: 210px;
+  padding-top: 40px;
+  font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+}
+.writeup14 > a > button{
+  width: 300px;
+  border: 2px solid var(---colour8);
+  display: block;
+  margin: auto;
+  background-color: var(---colour5);
+  color: var(---colour3);
+  padding: 6px 40px;
+  font-size: 16px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.head2{
+  color: var(---colour3);
+  font-size: 40px;
+  font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+  margin: 40px 0px 10px 277px;
+}
+.container5{
+  display: flex;
+  justify-content: center;
+}
+.image15{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 660px;
+  height: 371px;
+  background-image: url(/static/image/img2.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup15{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 660px;
+  height: 371px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup15 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup15 > h3 {
+  color: var(---colour3);
+  font-size: 32px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.writeup15 > p {
+  color: var(---colour3);
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 10px;
+}
+.icon15{
+    color: var(---colour3);
+    margin-top: 70px;
+    gap: 10px;
+}
+.container6{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+.image16{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img3.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup16{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup16 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup16 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon16{
+    color: var(---colour3);
+    margin-top: 30px;
+    gap: 10px;
+}
+.image17{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img4.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup17{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup17 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup17 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon17{
+    color: var(---colour3);
+    margin-top: 30px;
+    gap: 10px;
+}
+.image18{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img5.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup18{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup18 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup18 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon18{
+    color: var(---colour3);
+    margin-top: 30px;
+    gap: 10px;
+}
+.image19{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img6.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup19{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup19 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup19 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon19{
+    color: var(---colour3);
+    margin-top: 30px;
+    gap: 10px;
+}
+#button2{
+border: 2px solid var(---colour8);
+display: block;
+margin: auto;
+background-color: var(---colour9);
+color: var(---colour3);
+padding: 6px 40px;
+font-size: 16px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+border-radius: 20px;
+&:hover{
+    background-color: var(---colour8);
+    color: var(---colour3);
+    cursor: pointer;
+}
+}
+.head3{
+color: var(---colour3);
+font-size: 40px;
+font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+margin: 80px 0px 10px 277px;
+}
+.container7{
+display: flex;
+justify-content: center;
+}
+.image20{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 660px;
+height: 371px;
+background-image: url(/static/image/img7.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup20{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 660px;
+height: 371px;
+background-color: var(---colour1);
+padding: 28px 36px;
+}
+.writeup20 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup20 > h3 {
+color: var(---colour3);
+font-size: 32px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.writeup20 > p {
+font-size: 20px;
+color: var(---colour3);
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 40px;
+}
+.icon20{
+  color: var(---colour3);
+  margin-top: 60px;
+  gap: 10px;
+}
+.container8{
+display: flex;
+justify-content: center;
+margin-top: 30px;
+gap: 25px;
+margin-bottom: 50px;
+}
+.image21{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img8.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup21{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup21 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup21 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon21{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image22{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img9.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup22{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup22 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup22 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon22{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image23{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img10.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup23{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup23 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup23 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon23{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image24{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img11.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup24{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup24 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup24 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon24{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+#button3{
+border: 2px solid var(---colour8);
+display: block;
+margin: auto;
+background-color: var(---colour9);
+color: var(---colour3);
+padding: 6px 40px;
+font-size: 16px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+border-radius: 20px;
+&:hover{
+  background-color: var(---colour8);
+  color: var(---colour3);
+  cursor: pointer;
+}
+}
+.container9{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 25px;
+  margin-bottom: 50px;
+  }
+.head4{
+    color: var(---colour3);
+    font-size: 40px;
+    font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+    margin: 50px 0px 10px 277px;
+}
+.image25{
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    width: 312px;
+    height: 175px;
+    background-image: url(/static/image/img12.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.writeup25{
+    border-bottom-right-radius: 4px;
+    border-bottom-left-radius: 4px;
+    width: 312px;
+    height: 175px;
+    background-color: var(---colour1);
+    padding: 16px 15.9954px;
+}
+.writeup25 > span {
+    font-size: 12px;
+    font-family: Satoshi, "Satoshi Fallback", sans-serif;
+    color: var(---colour7);
+}
+.writeup25 > h3 {
+    color: var(---colour3);
+    font-size: 18px;
+    font-family: Satoshi, "Satoshi Fallback", sans-serif;
+    margin-top: 11px;
+}
+.icon25{
+      color: var(---colour3);
+      margin-top: 30px;
+      gap: 10px;
+}
+.image26{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img13.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup26{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup26 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup26 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 12px;
+}
+.icon26{
+    color: var(---colour3);
+    margin-top: 30px;
+    gap: 10px;
+}
+.image27{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img14.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup27{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup27 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup27 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon27{
+    color: var(---colour3);
+    margin-top: 35px;
+    gap: 10px;
+}
+.image28{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img14.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup28{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup28 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup28 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon28{
+    color: var(---colour3);
+    margin-top: 30px;
+    gap: 10px;
+}
+.image29{
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-image: url(/static/image/img15.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup29{
+  border-bottom-right-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 312px;
+  height: 175px;
+  background-color: var(---colour1);
+  padding: 16px 15.9954px;
+}
+.writeup29 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+.writeup29 > h3 {
+  color: var(---colour3);
+  font-size: 18px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+}
+.icon29{
+    color: var(---colour3);
+    margin-top: 30px;
+    gap: 10px;
+}
+#button4{
+  border: 2px solid var(---colour8);
+  display: block;
+  margin: auto;
+  background-color: var(---colour9);
+  color: var(---colour3);
+  padding: 6px 40px;
+  font-size: 16px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  border-radius: 20px;
+  &:hover{
+    background-color: var(---colour8);
+    color: var(---colour3);
+    cursor: pointer;
+  }
+}
+.head5{
+  color: var(---colour3);
+  font-size: 40px;
+  font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+  margin: 50px 0px 10px 277px;
+}
+.container10{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+.image30{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img16.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup30{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup30 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup30 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 12px;
+}
+.icon30{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image31{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img17.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup31{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup31 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup31 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon31{
+  color: var(---colour3);
+  margin-top: 20px;
+  gap: 10px;
+}
+.image32{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img18.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup32{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup32 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup32 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon32{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image33{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img19.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup33{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup33 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup33 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 10px;
+}
+.icon33{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+#button5{
+border: 2px solid var(---colour8);
+display: block;
+margin: auto;
+background-color: var(---colour9);
+color: var(---colour3);
+padding: 6px 40px;
+font-size: 16px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+border-radius: 20px;
+&:hover{
+  background-color: var(---colour8);
+  color: var(---colour3);
+  cursor: pointer;
+}
+}
+.head6{
+  color: var(---colour3);
+  font-size: 40px;
+  font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+  margin: 50px 0px 10px 277px;
+}
+.container11{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.image34{
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 660px;
+  height: 371px;
+  background-image: url(/static/image/img20.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup34{
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  width: 660px;
+  height: 371px;
+  background-color: var(---colour1);
+  padding: 28px 36px;
+}
+.writeup34 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+  .writeup34 > h3 {
+  color: var(---colour3);
+  font-size: 32px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+  }
+.writeup34 > p {
+  font-size: 20px;
+  color: var(---colour3);
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 40px;
+}
+.icon34{
+    color: var(---colour3);
+    margin-top: 110px;
+    gap: 10px;
+}
+.container12{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+.image35{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img21.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup35{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup35 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup35 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 12px;
+}
+.icon35{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image36{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img22.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup36{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup36 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup36 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon36{
+  color: var(---colour3);
+  margin-top: 20px;
+  gap: 10px;
+}
+.image37{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img23.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup37{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup37 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup37 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon37{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image38{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img24.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup38{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup38 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup38 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 10px;
+}
+.icon38{
+  color: var(---colour3);
+  margin-top: 20px;
+  gap: 10px;
+}
+#button6{
+border: 2px solid var(---colour8);
+display: block;
+margin: auto;
+background-color: var(---colour9);
+color: var(---colour3);
+padding: 6px 40px;
+font-size: 16px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+border-radius: 20px;
+&:hover{
+  background-color: var(---colour8);
+  color: var(---colour3);
+  cursor: pointer;
+}
+}
+.head7{
+  color: var(---colour3);
+  font-size: 40px;
+  font-family:"Clash Grotesk","Clash Grotesk-fallback",sans-serif;
+  margin: 70px 0px 10px 277px;
+}
+.container13{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.image39{
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  width: 660px;
+  height: 371px;
+  background-image: url(/static/image/img25.webp);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.writeup39{
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+  width: 660px;
+  height: 371px;
+  background-color: var(---colour1);
+  padding: 28px 36px;
+}
+.writeup39 > span {
+  font-size: 12px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  color: var(---colour7);
+}
+  .writeup39 > h3 {
+  color: var(---colour3);
+  font-size: 32px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 20px;
+  }
+.writeup39 > p {
+  font-size: 20px;
+  color: var(---colour3);
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  margin-top: 40px;
+}
+.icon39{
+    color: var(---colour3);
+    margin-top: 90px;
+    gap: 10px;
+}
+.container14{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+.image40{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img26.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup40{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup40 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup40 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 12px;
+}
+.icon40{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image41{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img27.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup41{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup41 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup41 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon41{
+  color: var(---colour3);
+  margin-top: 20px;
+  gap: 10px;
+}
+.image42{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img28.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup42{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup42 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup42 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 20px;
+}
+.icon42{
+  color: var(---colour3);
+  margin-top: 30px;
+  gap: 10px;
+}
+.image43{
+border-top-left-radius: 4px;
+border-top-right-radius: 4px;
+width: 312px;
+height: 175px;
+background-image: url(/static/image/img29.webp);
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.writeup43{
+border-bottom-right-radius: 4px;
+border-bottom-left-radius: 4px;
+width: 312px;
+height: 175px;
+background-color: var(---colour1);
+padding: 16px 15.9954px;
+}
+.writeup43 > span {
+font-size: 12px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+color: var(---colour7);
+}
+.writeup43 > h3 {
+color: var(---colour3);
+font-size: 18px;
+font-family: Satoshi, "Satoshi Fallback", sans-serif;
+margin-top: 10px;
+}
+.icon43{
+  color: var(---colour3);
+  margin-top: 20px;
+  gap: 10px;
+}
+#button7{
+  border: 2px solid var(---colour8);
+  display: block;
+  margin: auto;
+  background-color: var(---colour9);
+  color: var(---colour3);
+  padding: 6px 40px;
+  font-size: 16px;
+  font-family: Satoshi, "Satoshi Fallback", sans-serif;
+  border-radius: 20px;
+  &:hover{
+    background-color: var(---colour8);
+    color: var(---colour3);
+    cursor: pointer;
+  }
+}
+.container15{
+  padding-top: 70px;
+  margin-top: 200px;
+  background-color: var(---colour4);
+  width: 1880px;
+  height: 400px;
+}
+.img1{
+  margin: auto;
+  display: block;
+}
+.footerparent{
+  display: flex;
+  justify-content: center;
+  padding-top: 70px;
+}
+.footer{
+  color: var(---colour3);
+  gap: 10px;
+}
+.footer > span{
+  color: var(---colour3);
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.container15 > img{
+  margin: auto;
+  display: block;
+  padding-top: 30px;
+}
+.container15 > p{
+  color: white;
+  text-align: center;
+  padding-top: 30px;
+  font-size: 12px;
+}
